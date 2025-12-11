@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Currículo - Matheus</title>
+
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --blue-1: #0d6efd;
+            --blue-2: #0050d1;
+            --page-max-width: 900px;
+            /* ocupa mais da tela */
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #e9ebee;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        /* CONTAINER GRANDE NA TELA INTEIRA */
+        .page-container {
+            width: 100%;
+            max-width: var(--page-max-width);
+            margin: 20px auto;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 6px 22px rgba(0, 0, 0, 0.08);
+        }
+
+        /* CABEÇALHO */
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 28px 32px;
+            background: linear-gradient(135deg, var(--blue-1), var(--blue-2));
+            color: #fff;
+            flex-wrap: wrap;
+        }
+
+        .left-bloc {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            flex-shrink: 0;
+        }
+
+        .profile-info h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .profile-info .summary {
+            margin-top: 6px;
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .contact-info {
+            text-align: right;
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .contact-info i {
+            margin-right: 6px;
+        }
+
+        .content {
+            padding: 35px;
+        }
+
+        .section {
+            background: white;
+            margin-bottom: 25px;
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0px 3px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 24px;
+            color: var(--blue-2);
+            font-weight: 700;
+        }
+
+        .section p,
+        .section li {
+            font-size: 17px;
+            color: #222;
+        }
+
+        /* BOTÃO PDF discreto */
+        .pdf-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 8px 14px;
+            font-size: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(0, 0, 0, 0.45);
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            backdrop-filter: blur(4px);
+            z-index: 9999;
+        }
+
+        .pdf-btn:hover {
+            background: rgba(0, 0, 0, 0.65);
+        }
+
+        /* MODO IMPRESSÃO */
+        @media print {
+
+            body {
+                background: white !important;
+            }
+
+            .pdf-btn {
+                display: none !important;
+            }
+
+            .page-container {
+                box-shadow: none !important;
+                border-radius: 0 !important;
+                margin: 0 !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+
+            .header {
+                padding: 15px 20px !important;
+                background: #0d6efd !important;
+            }
+
+            .profile-img {
+                width: 120px !important;
+                height: 120px !important;
+            }
+
+            .section {
+                margin: 12px 0 !important;
+                box-shadow: none !important;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="pdf-btn" onclick="window.print()">
+        <i class="bi bi-filetype-pdf"></i> PDF
+    </button>
+
+    <div class="page-container">
+
+        <header class="header">
+            <div class="left-bloc">
+                <img src="67d12bf5-9726-4ebf-a614-c3ba20fa78c2.jpeg" class="profile-img">
+
+                <div class="profile-info">
+                    <h1>Matheus do Carmo de Freitas</h1>
+                    <div class="summary">Nascimento: 01/01/2009 </div>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <div><i class="bi bi-telephone-fill"></i> (27) 99530-1085</div>
+                <div><i class="bi bi-envelope-fill"></i> matheus01012009@gmail.com</div>
+                <div><i class="bi bi-geo-alt-fill"></i> Colatina, Orestes Bongiovani, 198</div>
+            </div>
+        </header>
+
+        <main class="content">
+
+            <section class="section">
+                <h2>Objetivo</h2>
+                <p>Busco minha primeira oportunidade para desenvolver minhas habilidades, adquirir experiência e
+                    contribuir com dedicação.</p>
+            </section>
+
+            <section class="section">
+                <h2>Habilidades</h2>
+                <ul>
+                    <li>Proatividade</li>
+                    <li>Organização</li>
+                    <li>Adaptabilidade</li>
+                    <li>Boa comunicação</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Experiências</h2>
+                <ul>
+                    <li>Criação de sites com HTML, CSS e JavaScript</li>
+                    <li>Projetos práticos em desenvolvimento de sistemas</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Cursos</h2>
+                <ul>
+                    <li>Desenvolvedor de Sistemas – SENAC Colatina</li>
+                    <li>Cursando Ensino Médio – Honório Fraga</li>
+                    <li>Pacote Oficce Basico – SENAC Colatina</li>
+
+                </ul>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
